@@ -4,6 +4,7 @@ Created with the built-in image-generation tool. These are original astronomical
 
 - `galaxy-cover.png`: panoramic profile cover.
 - `galaxy-avatar.png`: square profile image, composed for a circular crop.
+- `galaxy-avatar.jpg`: JPEG upload copy under GitHub’s 1 MB avatar limit; same composition.
 
 ## Cover prompt
 

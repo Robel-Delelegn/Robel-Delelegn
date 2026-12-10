@@ -74,7 +74,8 @@ You’ll find experiments in **learning from scratch, reinforcement learning, vi
 
 The common thread is curiosity: take something unfamiliar, build enough of it to understand it better, then see where it leads.
 
-**Tools across my work**  
+**Tools across my work**
+
 Python · TypeScript · JavaScript · PyTorch · React · Next.js · FastAPI · Node.js · ROS / Nav2
 
 [Explore my repositories →](https://github.com/Robel-Delelegn?tab=repositories)
