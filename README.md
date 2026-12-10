@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">Robel</h1>
+<p align="center"><strong>Final-year electrical engineering student</strong><br />Robotics · Control systems · Artificial intelligence</p>
 <p align="center"><em>Curious about the universe. Learning by building.</em></p>
 <p align="center">
   <a href="#what-pulls-me-in">Curiosity</a> &nbsp; · &nbsp;
@@ -13,33 +14,33 @@
 
 ---
 
-I’m fascinated by how things work—from the structure of the universe to the way a machine learns something it wasn’t explicitly told.
+I’m **Robel, a final-year electrical engineering student** interested in robotics, control systems and artificial intelligence. I’m drawn to how these fields meet: sensing what is happening, deciding what to do and making a physical system respond.
 
-Code gives me a way to explore that curiosity. I can take an idea, build a small version of it, watch what happens and find out where my understanding breaks. My work moves between artificial intelligence, mathematics, computer vision, robotics and the software that brings them together.
+Building things helps me understand them. Code, models and experiments give me a way to test an idea, see what happens and find the gaps in my understanding.
 
-This is where I keep those explorations. Some are practical applications. Others start with a question I want to understand better.
+Outside engineering, I love wondering about the universe and thinking about existence—why we’re here, what it means to exist and how much we can really understand. That curiosity is personal, and it’s why there’s a galaxy here.
 
 ## What pulls me in
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>The universe</h3>
-Galaxies, scale, structure—and how much there still is to understand. The universe is a reminder that even a good answer can open a much bigger question.
+<h3>Electrical engineering &amp; control</h3>
+Feedback, dynamics and the connection between a model and a real system. I’m interested in how we make systems behave reliably when conditions change.
 </td>
 <td width="50%" valign="top">
-<h3>Intelligence</h3>
-How can a system learn from experience, recognize something unfamiliar or decide what to do next? Neural networks, reinforcement learning and agents let me explore pieces of that question.
+<h3>Robotics</h3>
+Bringing sensing, control and decision-making together. I like the point where an idea in software becomes movement or interaction in the physical world.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>Mathematics</h3>
-The connection between an equation and something we can observe. I’m interested in what happens when mathematical structure becomes part of a learning system.
+<h3>Artificial intelligence</h3>
+How machines learn, perceive and choose actions. My explorations include neural networks, computer vision, reinforcement learning and agents.
 </td>
 <td width="50%" valign="top">
-<h3>Machines that interact</h3>
-The moment software reaches beyond a screen: interpreting an image, responding to a gesture or turning an instruction into movement.
+<h3>The universe &amp; existence</h3>
+A personal fascination with the cosmos and the philosophical questions it brings up. I enjoy wondering about existence, our place in the universe and the limits of what we know.
 </td>
 </tr>
 </table>
@@ -50,7 +51,7 @@ The moment software reaches beyond a screen: interpreting an image, responding t
 
 **Turn the question into an experiment.** A model, a simulation or a small prototype makes an idea easier to examine. It also makes the gaps in my understanding harder to ignore.
 
-**Follow it into the real system.** I enjoy connecting the learning part to the backend, the interface and, sometimes, a physical machine. Each connection raises a different kind of problem.
+**Connect the fields.** I’m interested in where electrical engineering, control and AI meet. Robotics brings those interests together, while software gives me a way to experiment with them.
 
 **Keep room to revise.** A working result is useful. Understanding why it works—and where it stops working—is more interesting.
 
@@ -60,7 +61,7 @@ The moment software reaches beyond a screen: interpreting an image, responding t
 
 - What does it mean for a model to understand something rather than reproduce a pattern?
 - How much can a system learn through interaction instead of instruction?
-- Can knowledge of the physical world make learning more efficient?
+- How can learning and feedback control work together in a changing environment?
 - What changes when an agent’s decision has to become a real action?
 - How do we make complicated systems understandable to the people using them?
 
@@ -82,7 +83,7 @@ Python · TypeScript · JavaScript · PyTorch · React · Next.js · FastAPI · 
 
 ## Say hello
 
-If you’re exploring intelligence, the universe or an idea that crosses a few different fields, I’d enjoy comparing notes. Questions, thoughtful feedback and collaborations are welcome.
+If you’re working on robotics, control systems or AI, I’d enjoy comparing notes or building something together. I’m also happy to get lost in a conversation about the universe and existence.
 
 You can start a conversation in [the profile repository](https://github.com/Robel-Delelegn/Robel-Delelegn/issues).
 
