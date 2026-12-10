@@ -8,16 +8,12 @@ I like working across the whole system: **the model, the backend and the interfa
 
 ### Selected builds
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Robel-Delelegn/palm_intelligence"><img src="./assets/palm.svg" width="100%" alt="PALM Intelligence: date-palm mapping, image measurements and AI-assisted investigation. Python, FastAPI and Next.js." /></a></td>
-<td width="50%"><a href="https://github.com/Robel-Delelegn/chat-based-rc-car-agentic-control"><img src="./assets/robot.svg" width="100%" alt="Language to motion: an agent turns natural-language instructions into robot missions using Node.js, OpenAI and ROS/Nav2." /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Robel-Delelegn/PPO_Reinforcement_learning_on_Breakout"><img src="./assets/breakout.svg" width="100%" alt="Learning to play: Atari Breakout with behavior cloning, PPO training and a runnable pretrained checkpoint." /></a></td>
-<td width="50%"><a href="https://github.com/Robel-Delelegn/Solution-Approximation-using-PINNs"><img src="./assets/pinn.svg" width="100%" alt="Learning with physics: neural function approximation constrained by differential equations." /></a></td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/Robel-Delelegn/palm_intelligence"><img src="./assets/palm.svg" width="400" alt="PALM Intelligence: date-palm mapping, image measurements and AI-assisted investigation. Python, FastAPI and Next.js." /></a>
+<a href="https://github.com/Robel-Delelegn/chat-based-rc-car-agentic-control"><img src="./assets/robot.svg" width="400" alt="Language to motion: an agent turns natural-language instructions into robot missions using Node.js, OpenAI and ROS/Nav2." /></a>
+<a href="https://github.com/Robel-Delelegn/PPO_Reinforcement_learning_on_Breakout"><img src="./assets/breakout.svg" width="400" alt="Learning to play: Atari Breakout with behavior cloning, PPO training and a runnable pretrained checkpoint." /></a>
+<a href="https://github.com/Robel-Delelegn/Solution-Approximation-using-PINNs"><img src="./assets/pinn.svg" width="400" alt="Learning with physics: neural function approximation constrained by differential equations." /></a>
+</p>
 
 ### Currently building · PALM Intelligence
 
